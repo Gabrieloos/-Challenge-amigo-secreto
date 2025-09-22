@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Amigos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    input, button {
+      padding: 8px;
+      margin: 5px 0;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    #resultado {
+      margin-top: 15px;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <h2>Adicionar Amigo</h2>
+
+  <!-- Campo de entrada e botões -->
+  <input type="text" id="amigo" placeholder="Digite o nome do amigo">
+  <button onclick="adicionarAmigo()">Adicionar</button>
+  <button onclick="sortearAmigo()">Sortear Amigo</button>
+
+  <!-- Lista de amigos -->
+  <h3>Lista de Amigos:</h3>
+  <ul id="listaAmigos"></ul>
+
+  <!-- Resultado do sorteio -->
+  <p id="resultado"></p>
+
+  <!-- Script JavaScript externo -->
+  <script src="app.js"></script>
+</body>
+</html>
